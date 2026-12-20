@@ -13,5 +13,7 @@ fn main() {
     let miss = event_bus::publish(b, 9);
     assert(!miss.ok && miss.rc == 2);
     assert(event_bus::bus_diagnostic(miss.rc) == "no active subscriber for topic");
+    let e1 = event_bus::publish(b, 0);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
