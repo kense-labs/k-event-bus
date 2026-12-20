@@ -1,6 +1,6 @@
 # k-event-bus
 
-K1098 · 进程内事件总线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1098 · 进程内事件总线 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 进程内主题事件总线，仅将事件精准投递到匹配主题且处于活跃状态的订阅者并统计投递次数。
 
@@ -11,7 +11,7 @@ K1098 · 进程内事件总线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import event_bus;`：
 
 ```sh
-k add kense-labs/k-event-bus --version "^0.1.0"
+k add kense-labs/k-event-bus --version "^0.1.1"
 k lock
 k audit
 ```
