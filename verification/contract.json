@@ -1,0 +1,8 @@
+{
+  "scope": "进程内主题事件总线，仅将事件精准投递到匹配主题且处于活跃状态的订阅者并统计投递次数。",
+  "domain": "订阅主题配置、取消状态与发布主题 ID 共 36 组投递验证。",
+  "mutant": [
+    "        if b.active[i] == 1 && b.topics[i] == topic {",
+    "        if b.topics[i] == topic {"
+  ]
+}
