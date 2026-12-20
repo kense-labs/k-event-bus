@@ -1,7 +1,7 @@
 namespace event_bus;
 
 import std;
-import .internal.core;
+import .internal.event_bus_core;
 
 struct EventBus {
     count:    i64    = 0,
@@ -32,7 +32,7 @@ fn add_sub(b: EventBus&, topic: i64) -> i64 {
 }
 
 fn publish(b: EventBus&, topic: i64) -> PublishReport {
-    if !core::topic_valid(topic) {
+    if !event_bus_core::topic_valid(topic) {
         return PublishReport { ok: false, rc: 1, delivered: 0 };
     }
     var n: i64 = 0;

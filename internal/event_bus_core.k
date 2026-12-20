@@ -1,4 +1,4 @@
-namespace core;
+namespace event_bus_core;
 
 import std;
 
