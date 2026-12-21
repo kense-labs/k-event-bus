@@ -25,8 +25,8 @@ fn bus_diagnostic(rc: i64) -> const u8[:] {
 fn add_sub(b: EventBus&, topic: i64) -> i64 {
     if topic <= 0 || b.count >= 8 { return -1; }
     let id = b.count;
-    b.active[id] = 1;
-    b.topics[id] = topic;
+    b.active[(id) & 7] = 1;
+    b.topics[(id) & 7] = topic;
     b.count += 1;
     return id;
 }
@@ -38,7 +38,7 @@ fn publish(b: EventBus&, topic: i64) -> PublishReport {
     var n: i64 = 0;
     for i in 0..b.count {
         if b.active[i] == 1 && b.topics[i] == topic {
-            b.received[i] += 1;
+            b.received[(i) & 7] += 1;
             n += 1;
         }
     }
